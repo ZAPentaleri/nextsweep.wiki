@@ -1,4 +1,4 @@
-Record management functions.
+Record management methods.
 
 ## Module import
 
@@ -20,7 +20,9 @@ require(['SuiteScripts/NextSweep/next-record'], nextRecord => {
 
 # Functions
 
-## quickCreate &mdash; Create Records
+## quickCreate
+
+Creates a single new record.
 
 ### Parameters
 
@@ -206,7 +208,9 @@ nextRecord.quickCreate({
 nextRecord.quickCreate({ type: 'examplerecordtype', });
 ```
 
-## quickUpdate &mdash; Update Records
+## quickUpdate
+
+Modifies a single existing record.
 
 ### Parameters
 
