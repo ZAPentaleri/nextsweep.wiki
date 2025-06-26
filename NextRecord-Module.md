@@ -249,3 +249,5 @@ _Same as quickCreate._
 ### Returns
 
 Record ID or Record instance (if `flags.noSave` is set)
+
+***
