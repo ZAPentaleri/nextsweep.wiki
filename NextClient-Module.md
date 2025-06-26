@@ -3,7 +3,7 @@ Client-supporting helper methods.
 ## Module import
 
 ```
-require(['SuiteScripts/NextSweep/next-client'], nextRuntime => {
+require(['SuiteScripts/NextSweep/next-client'], nextClient => {
     // your code here
 });
 ```
