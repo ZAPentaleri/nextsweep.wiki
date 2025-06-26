@@ -34,3 +34,5 @@ the one you want.
 A maximum of 10000 (ten thousand) PDFs will be rendered per request. Take care
 that your PC does not go to sleep during long-lived download-renders, as
 unexpected client behavior may arise (the server will not be affected).
+
+***
