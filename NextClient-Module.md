@@ -57,3 +57,5 @@ Optionally escaped characters: `\n`
 ### Returns
 
 A sanitized string
+
+***
