@@ -277,9 +277,9 @@ Initial and final slashes are ignored.
 
 ### Parameters
 
-|  Key   |  Type  | Required | Description           |
-|:------:|:------:|:--------:|:----------------------|
-| `path` | string | &#x3007; | A file or folder path |
+| Parameter |  Type  | Required | Description           |
+|:---------:|:------:|:--------:|:----------------------|
+|  `path`   | string | &#x3007; | A file or folder path |
 
 ### Returns
 
@@ -294,7 +294,7 @@ E.g. `["SuiteScripts", "NextSweep", "next-file.js"]` becomes
 
 ### Parameters
 
-|     Key     |                Type                 | Required | Description                 |
+|  Parameter  |                Type                 | Required | Description                 |
 |:-----------:|:-----------------------------------:|:--------:|:----------------------------|
 | (arguments) | string arguments \|<br>string array | &#x3007; | A split file or folder path |
 
@@ -302,15 +302,31 @@ E.g. `["SuiteScripts", "NextSweep", "next-file.js"]` becomes
 
 The input path joined by forward slashes (`/`)
 
+## sanitizeFileName
+
+Sanitizes a file name by replacing illegal characters with underscores.
+
+E.g. `"asdf?gh/jkl.txt"` becomes `asdf_gh_jkl.txt`
+
+### Parameters
+
+| Parameter  |  Type  | Required | Description |
+|:----------:|:------:|:--------:|:------------|
+| `fileName` | string | &#x3007; | A file name |
+
+### Returns
+
+The input path split by forward slash (`/`)
+
 ## getFileId
 
 Gets a file's ID by path.
 
 ### Parameters
 
-|  Key   |  Type  | Required | Description |
-|:------:|:------:|:--------:|:------------|
-| `path` | string | &#x3007; | A file path |
+| Parameter |  Type  | Required | Description |
+|:---------:|:------:|:--------:|:------------|
+|  `path`   | string | &#x3007; | A file path |
 
 ### Returns
 
@@ -322,9 +338,9 @@ Gets a file's path by ID.
 
 ### Parameters
 
-| Key  |  Type  | Required | Description |
-|:----:|:------:|:--------:|:------------|
-| `id` | string | &#x3007; | A file ID   |
+| Parameter |  Type  | Required | Description |
+|:---------:|:------:|:--------:|:------------|
+|   `id`    | string | &#x3007; | A file ID   |
 
 ### Returns
 
@@ -336,9 +352,9 @@ Gets a file's name (extension inclusive) by ID.
 
 ### Parameters
 
-| Key  |  Type  | Required | Description |
-|:----:|:------:|:--------:|:------------|
-| `id` | string | &#x3007; | A file ID   |
+| Parameter |  Type  | Required | Description |
+|:---------:|:------:|:--------:|:------------|
+|   `id`    | string | &#x3007; | A file ID   |
 
 ### Returns
 
@@ -350,9 +366,9 @@ Get's a file's parent folder (ID) by ID.
 
 ### Parameters
 
-| Key  |  Type  | Required | Description |
-|:----:|:------:|:--------:|:------------|
-| `id` | string | &#x3007; | A file ID   |
+| Parameter |  Type  | Required | Description |
+|:---------:|:------:|:--------:|:------------|
+|   `id`    | string | &#x3007; | A file ID   |
 
 ### Returns
 
@@ -364,9 +380,9 @@ Get's a folder's ID by path.
 
 ### Parameters
 
-|  Key   |  Type  | Required | Description   |
-|:------:|:------:|:--------:|:--------------|
-| `path` | string | &#x3007; | A folder path |
+| Parameter |  Type  | Required | Description   |
+|:---------:|:------:|:--------:|:--------------|
+|  `path`   | string | &#x3007; | A folder path |
 
 ### Returns
 
@@ -378,9 +394,9 @@ Gets a folder's path by ID.
 
 ### Parameters
 
-| Key  |  Type  | Required | Description |
-|:----:|:------:|:--------:|:------------|
-| `id` | string | &#x3007; | A folder ID |
+| Parameter |  Type  | Required | Description |
+|:---------:|:------:|:--------:|:------------|
+|   `id`    | string | &#x3007; | A folder ID |
 
 ### Returns
 
@@ -392,9 +408,9 @@ Get's a folder's name by ID.
 
 ### Parameters
 
-| Key  |  Type  | Required | Description |
-|:----:|:------:|:--------:|:------------|
-| `id` | string | &#x3007; | A folder ID |
+| Parameter |  Type  | Required | Description |
+|:---------:|:------:|:--------:|:------------|
+|   `id`    | string | &#x3007; | A folder ID |
 
 ### Returns
 
@@ -406,9 +422,9 @@ Gets a folder's parent (ID) by ID.
 
 ### Parameters
 
-| Key  |  Type  | Required | Description |
-|:----:|:------:|:--------:|:------------|
-| `id` | string | &#x3007; | A folder ID |
+| Parameter |  Type  | Required | Description |
+|:---------:|:------:|:--------:|:------------|
+|   `id`    | string | &#x3007; | A folder ID |
 
 ### Returns
 
