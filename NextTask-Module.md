@@ -146,3 +146,5 @@ Gets the result and/or status of a PDF Render Task by ID.
 ### Returns
 
 A PdfTaskResult instance
+
+***
